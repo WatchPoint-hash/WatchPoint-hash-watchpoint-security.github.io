@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Умные смарт-замки Jaify в Ташкенте — установка под ключ | WatchPoint</title>
+  <meta name="description" content="Каталог и установка биометрических умных смарт-замков Jaify в Ташкенте. 3D Face ID, отпечаток пальца, видеоглазок, управление со смартфона. Цена от 1 800 000 сум, гарантия 1 год.">
+  <meta name="keywords" content="умные замки Ташкент, смарт замки Jaify, электронный замок установка, Face ID замок, биометрический замок, WatchPoint Security">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://watchpoint.uz/smart-locks.html">
+
+  <meta property="og:title" content="Умные смарт-замки Jaify в Ташкенте | WatchPoint">
+  <meta property="og:description" content="Биометрические электронные замки Jaify с 3D Face ID, видеоглазком и приложением. Установка под ключ в Ташкенте.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://watchpoint.uz/smart-locks.html">
+  <meta property="og:image" content="https://watchpoint.uz/jaify-lock6.jpg.jpg">
+
+  <link rel="icon" href="logo.png" type="image/png">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <style>
+    :root {
+      --bg: #f4f7fc;
+      --panel: #ffffff;
+      --text: #1a202c;
+      --muted: #4a5568;
+      --brand: #0056ff;
+      --active: #00b887;
+      --dark: #0a0f1e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg); color: var(--text);
+      scroll-behavior: smooth; padding-top: 76px; overflow-x: hidden;
+    }
+
+    .jaify-tech-gradient {
+      background: linear-gradient(135deg, #00e0a4 0%, #1f7cff 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      display: inline-block; font-weight: 800;
+    }
+    .jaify-inline { height: 1.25em; width: auto; vertical-align: -0.25em; display: inline-block; margin: 0 2px; }
+    .jaify-inline-dark { height: 1.25em; width: auto; vertical-align: -0.25em; display: inline-block; background: #fff; padding: 2px 7px; border-radius: 6px; margin: 0 3px; }
+
+    /* ШАПКА */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; height: 76px;
+      background: rgba(255, 255, 255, 0.98); backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      z-index: 1000; border-bottom: 1px solid rgba(0, 0, 0, 0.08); padding: 0 24px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; }
+    .nav-brand img { height: 40px; width: auto; object-fit: contain; }
+    .nav-brand-text { display: flex; flex-direction: column; line-height: 1.12; }
+    .nav-brand-title { font-weight: 800; font-size: 1.05rem; color: var(--dark); letter-spacing: 0.4px; text-transform: uppercase; }
+    .nav-brand-subtitle { font-size: 0.62rem; color: var(--muted); font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; }
+
+    .nav-menu { display: flex; align-items: center; gap: 18px; list-style: none; }
+    .nav-menu a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.9rem; white-space: nowrap; transition: .25s; }
+    .nav-menu a:hover, .nav-menu a.active { color: var(--brand); }
+    .nav-menu a.active { position: relative; }
+    .nav-menu a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 2.5px; background: var(--brand); border-radius: 3px; }
+
+    .nav-actions { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .lang-switcher { display: flex; align-items: center; background: #f0f4f8; border-radius: 30px; padding: 3px; border: 1px solid rgba(0,0,0,0.06); }
+    .lang-btn { background: transparent; border: none; padding: 5px 9px; border-radius: 20px; font-size: 0.76rem; font-weight: 700; color: var(--muted); cursor: pointer; }
+    .lang-btn.active { background: var(--dark); color: #fff; }
+    .nav-cta-btn { background: var(--dark); color: #fff; text-decoration: none; font-weight: 700; font-size: 0.85rem; padding: 10px 18px; border-radius: 30px; white-space: nowrap; }
+    .nav-cta-btn:hover { background: var(--brand); }
+    .menu-toggle { display: none; background: transparent; border: 1px solid rgba(0,0,0,0.12); border-radius: 8px; width: 40px; height: 40px; font-size: 1.25rem; cursor: pointer; color: var(--dark); }
+
+    .mobile-drawer {
+      display: none; position: fixed; top: 70px; left: 0; right: 0; background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.08); padding: 14px 20px 20px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08); z-index: 999; flex-direction: column; gap: 12px;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.98rem; padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,0.04); }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #0a0f1e 0%, #102447 100%);
+      color: #fff; text-align: center; padding: 78px 20px;
+    }
+    .hero-badge {
+      display: inline-block; background: rgba(0, 224, 164, 0.16); color: #00e0a4;
+      padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(1.9rem, 4vw, 2.9rem); max-width: 880px; margin: 0 auto 14px; line-height: 1.18; }
+    .hero p { font-size: 1.1rem; max-width: 740px; margin: 0 auto 26px; color: #cbd5e0; line-height: 1.6; }
+    .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    section { padding: 68px 20px; text-align: center; }
+    section h2 { font-size: clamp(1.6rem, 2.8vw, 2.1rem); color: var(--dark); margin-bottom: 14px; }
+    section p.section-desc { max-width: 840px; margin: 0 auto 36px; color: var(--muted); font-size: 1.04rem; line-height: 1.65; }
+    section.white { background: #fff; }
+    section.alt { background: #f4f7fc; }
+
+    /* КАРТОЧКИ ЗАМКОВ */
+    .locks-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1140px; margin: 0 auto; }
+    .lock-card {
+      background: #fff; border-radius: 16px; overflow: hidden; text-align: left;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.06);
+      display: flex; flex-direction: column;
+    }
+    .lock-card img { width: 100%; height: 260px; object-fit: cover; display: block; }
+    .lock-body { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
+    .lock-body h3 { font-size: 1.12rem; color: var(--dark); margin-bottom: 6px; }
+    .lock-body p { font-size: 0.9rem; color: var(--muted); line-height: 1.5; margin-bottom: 14px; flex-grow: 1; }
+    .lock-badge {
+      align-self: flex-start; font-size: 0.78rem; background: rgba(0,86,255,0.08); color: var(--brand);
+      padding: 4px 10px; border-radius: 6px; font-weight: 700;
+    }
+    .lock-badge.flagship { background: rgba(0,184,135,0.14); color: var(--active); }
+
+    /* СПЕЦИФИКАЦИИ */
+    .specs-box {
+      max-width: 1100px; margin: 0 auto; background: var(--dark); color: #fff;
+      padding: 40px 30px; border-radius: 20px; text-align: left; box-shadow: 0 15px 35px rgba(10,15,30,0.14);
+    }
+    .specs-box h2 { color: #fff; text-align: center; margin-bottom: 10px; }
+    .specs-box > p { color: #cbd5e0; text-align: center; max-width: 720px; margin: 0 auto 30px; }
+    .specs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .spec-card { background: rgba(255,255,255,0.06); padding: 24px; border-radius: 14px; }
+    .spec-card.base { border-left: 4px solid var(--brand); }
+    .spec-card.flag { border-left: 4px solid var(--active); }
+    .spec-card h3 { font-size: 1.15rem; margin-bottom: 12px; color: #fff; }
+    .spec-card ul { list-style: none; color: #cbd5e0; font-size: 0.94rem; line-height: 1.8; }
+    .spec-card ul li::before { content: "• "; color: #00e0a4; font-weight: 700; }
+
+    /* ПЛАТФОРМА JAIFY */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; max-width: 1100px; margin: 0 auto; }
+    .info-card {
+      background: #fff; border-radius: 16px; padding: 28px 24px; text-align: left;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.04); border-top: 4px solid var(--brand);
+    }
+    .info-card.green { border-top-color: var(--active); }
+    .info-card h3 { font-size: 1.22rem; color: var(--dark); margin-bottom: 10px; }
+    .info-card p { font-size: 0.95rem; color: var(--muted); line-height: 1.6; margin-bottom: 12px; }
+    .info-card ul { list-style: none; color: var(--muted); font-size: 0.92rem; line-height: 1.7; }
+
+    /* КНОПКИ */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 12px; color: #fff; text-decoration: none;
+      font-weight: 700; font-size: 0.96rem; transition: .25s; box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-green { background: #00b887; }
+    .btn-blue { background: #1f7cff; }
+    .btn-tg { background: #0088cc; }
+    .btn-outline { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.32); box-shadow: none; }
+
+    .cta-banner {
+      max-width: 1100px; margin: 0 auto; background: var(--dark); color: #fff;
+      border-radius: 20px; padding: 40px 28px; text-align: center;
+    }
+    .cta-banner h2 { color: #fff; margin-bottom: 10px; }
+    .cta-banner p { color: #cbd5e0; max-width: 680px; margin: 0 auto 22px; line-height: 1.6; }
+    .phone-big { display: block; font-size: 1.35rem; font-weight: 800; color: #00e0a4; text-decoration: none; margin-bottom: 20px; }
+
+    footer { padding: 28px 20px; text-align: center; background: #fff; color: #718096; font-size: 0.9rem; border-top: 1px solid rgba(0,0,0,0.06); }
+
+    @media (max-width: 1180px) {
+      .nav-menu { display: none; }
+      .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+      nav { padding: 0 16px; height: 70px; }
+      body { padding-top: 70px; }
+      .locks-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 720px) {
+      .nav-cta-btn { display: none; }
+      .locks-grid, .specs-grid, .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="WatchPoint Security">
+      <div class="nav-brand-text">
+        <span class="nav-brand-title">WatchPoint</span>
+        <span class="nav-brand-subtitle">Security</span>
+      </div>
+    </a>
+
+    <ul class="nav-menu">
+      <li><a href="index.html" data-i18n="nav-home">Главная</a></li>
+      <li><a href="videonablyudenie.html" data-i18n="nav-cctv">Видеонаблюдение</a></li>
+      <li><a href="smart-locks.html" class="active" data-i18n="nav-locks">Смарт-замки</a></li>
+      <li><a href="#catalog" data-i18n="nav-catalog">Модели</a></li>
+      <li><a href="#specs" data-i18n="nav-specs">Характеристики</a></li>
+      <li><a href="#contacts" data-i18n="nav-contacts">Контакты</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="lang-switcher">
+        <button class="lang-btn" onclick="setLang('en', this)">EN</button>
+        <button class="lang-btn active" onclick="setLang('ru', this)">RU</button>
+        <button class="lang-btn" onclick="setLang('uz', this)">UZ</button>
+      </div>
+      <a href="https://t.me/watchpointcctv24" target="_blank" class="nav-cta-btn" data-i18n="cta-btn">Запросить расчёт</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+    </div>
+  </nav>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="index.html" data-i18n="nav-home">Главная</a>
+    <a href="videonablyudenie.html" data-i18n="nav-cctv">Видеонаблюдение</a>
+    <a href="smart-locks.html" data-i18n="nav-locks">Смарт-замки</a>
+    <a href="#catalog" data-i18n="nav-catalog">Модели</a>
+    <a href="#specs" data-i18n="nav-specs">Характеристики</a>
+    <a href="#contacts" data-i18n="nav-contacts">Контакты</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-badge" data-i18n="hero-badge">Официальное партнёрство • С 2026 года</div>
+    <h1 data-i18n="hero-title">Умные смарт-замки <img src="jaify-logo.png.png" alt="Jaify" class="jaify-inline-dark"> в Ташкенте</h1>
+    <p data-i18n="hero-desc">Биометрические электронные замки от Zhejiang JAIFY Co., Ltd. с 3D Face ID, отпечатком пальца, видеоглазком и управлением со смартфона. Подбор под вашу дверь и монтаж от 1 800 000 сум.</p>
+    <div class="hero-actions">
+      <a href="#catalog" class="btn btn-green" data-i18n="hero-btn1">Смотреть модели</a>
+      <a href="https://t.me/watchpointcctv24" target="_blank" class="btn btn-outline" data-i18n="hero-btn2">Подобрать под дверь</a>
+    </div>
+  </header>
+
+  <!-- КАТАЛОГ МОДЕЛЕЙ -->
+  <section class="white" id="catalog">
+    <h2 data-i18n="catalog-title">🔐 Линейка умных замков <img src="jaify-logo.png.png" alt="Jaify" class="jaify-inline"> <span class="jaify-tech-gradient">Tech</span></h2>
+    <p class="section-desc" data-i18n="catalog-desc">Надёжная защита и современный дизайн для квартир, коттеджей и офисов в Ташкенте.</p>
+
+    <div class="locks-grid">
+      <div class="lock-card">
+        <img src="jaify-lock1.jpg.jpg" alt="Базовая модель смарт-замка Jaify">
+        <div class="lock-body">
+          <h3>Базовая модель замка</h3>
+          <p>Несколько способов открытия, безопасная ручка, разблокировка отпечатком, электронный звонок, питание 4×AA.</p>
+          <span class="lock-badge">Базовый комплект</span>
+        </div>
+      </div>
+
+      <div class="lock-card">
+        <img src="jaify-lock2.jpg.jpg" alt="Премиальный черный смарт-замок Jaify">
+        <div class="lock-body">
+          <h3>Премиальный черный дизайн</h3>
+          <p>Управление пользователями, настройка голосовой навигации и Bluetooth-сети.</p>
+          <span class="lock-badge">Стиль и комфорт</span>
+        </div>
+      </div>
+
+      <div class="lock-card">
+        <img src="jaify-lock3.jpg.jpg" alt="Смарт-замок Jaify с видеоглазком">
+        <div class="lock-body">
+          <h3>Замок с видеоглазком</h3>
+          <p>Интеграция с приложением Jaify, двусторонний домофон и облачное хранилище.</p>
+          <span class="lock-badge">Безопасность</span>
+        </div>
+      </div>
+
+      <div class="lock-card">
+        <img src="jaify-lock4.jpg.jpg" alt="Смарт-замок Jaify с усиленным ригельным механизмом">
+        <div class="lock-body">
+          <h3>Усиленный ригельный механизм</h3>
+          <p>Уведомления о тревоге, контроль доступа и совместное использование разрешений.</p>
+          <span class="lock-badge">Защита</span>
+        </div>
+      </div>
+
+      <div class="lock-card">
+        <img src="jaify-lock5.jpg.jpg" alt="Смарт-замок Jaify с литиевой батареей">
+        <div class="lock-body">
+          <h3>Модель с литиевой батареей</h3>
+          <p>Автономное питание от емкого аккумулятора с поддержкой Wi-Fi и удаленного контроля.</p>
+          <span class="lock-badge">Энергоэффективность</span>
+        </div>
+      </div>
+
+      <div class="lock-card">
+        <img src="jaify-lock6.jpg.jpg" alt="Флагманский смарт-замок Jaify с 3D Face ID">
+        <div class="lock-body">
+          <h3>Флагман с 3D распознаванием лиц</h3>
+          <p>Большой OLED-экран 4,5 дюйма, доступ без рук, видеозвонок по приложению Jaify.</p>
+          <span class="lock-badge flagship">Флагман 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ -->
+  <section class="alt" id="specs">
+    <div class="specs-box">
+      <h2>⚙️ Технические спецификации <img src="jaify-logo.png.png" alt="Jaify" class="jaify-inline-dark"></h2>
+      <p>Сравнение возможностей базовой и флагманской серий умных замков.</p>
+      <div class="specs-grid">
+        <div class="spec-card base">
+          <h3>🔒 Базовая серия</h3>
+          <ul>
+            <li>Несколько способов открытия дверей</li>
+            <li>Разблокировка отпечатком пальца</li>
+            <li>Безопасная ручка и электронный звонок</li>
+            <li>Управление пользователями</li>
+            <li>Настройка Bluetooth-сети и голосовой навигации</li>
+            <li>Автономное питание: батарейки 4×AA</li>
+          </ul>
+        </div>
+        <div class="spec-card flag">
+          <h3>👑 Флагманская серия</h3>
+          <ul>
+            <li>3D-распознавание лиц и доступ без рук</li>
+            <li>OLED-экран 4,5 дюйма</li>
+            <li>Видеозвонок по приложению Jaify</li>
+            <li>Двусторонний домофон + облачное хранилище</li>
+            <li>Wi-Fi модуль и перезаряжаемая литиевая батарея</li>
+            <li>Уведомления о тревоге и выдача временных прав</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О ПЛАТФОРМЕ JAIFY -->
+  <section class="white">
+    <h2>☁️ Почему выбирают экосистему <img src="jaify-logo.png.png" alt="Jaify" class="jaify-inline"> <span class="jaify-tech-gradient">Tech</span></h2>
+    <p class="section-desc">Международный разработчик Zhejiang JAIFY Co., Ltd. объединяет умные замки и облачные камеры в одном приложении.</p>
+    <div class="grid-2">
+      <div class="info-card">
+        <h3>☁️ Надёжная облачная платформа</h3>
+        <p>3 собственных R&D-центра и глобальные серверы (AWS, Google Cloud) для более чем 100 млн пользователей по всему миру.</p>
+        <ul>
+          <li>✔ Стабильный удалённый доступ без зависаний</li>
+          <li>✔ Хранение архива в облаке и на TF-карте до 256 ГБ</li>
+          <li>✔ Мгновенные push-уведомления на iOS и Android</li>
+        </ul>
+      </div>
+      <div class="info-card green">
+        <h3>🧠 Сценарный ИИ и безопасность</h3>
+        <p>Алгоритмы искусственного интеллекта для охраны дома, семьи и бизнеса:</p>
+        <ul>
+          <li>✔ Контроль периметра: люди, машины, животные, огонь</li>
+          <li>✔ Забота о близких: детекция падений и опасных зон</li>
+          <li>✔ Технология AOV и 2 объектива — запись 24/7 (H.265)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="alt" id="contacts">
+    <div class="cta-banner">
+      <h2>Подберём смарт-замок под вашу дверь</h2>
+      <p>Пришлите фото двери в Telegram или позвоните инженеру — проверим совместимость и назовём точную стоимость установки.</p>
+      <a href="tel:+998942485755" class="phone-big">+998 94 248 57 55</a>
+      <div class="hero-actions">
+        <a href="tel:+998942485755" class="btn btn-blue">Позвонить инженеру</a>
+        <a href="https://t.me/watchpointcctv24" target="_blank" class="btn btn-tg">Написать в Telegram</a>
+        <a href="videonablyudenie.html" class="btn btn-outline">Видеонаблюдение под ключ →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 WatchPoint Security. Все права защищены.</footer>
+
+  <script>
+    const translations = {
+      ru: {
+        "nav-home": "Главная", "nav-cctv": "Видеонаблюдение", "nav-locks": "Смарт-замки",
+        "nav-catalog": "Модели", "nav-specs": "Характеристики", "nav-contacts": "Контакты", "cta-btn": "Запросить расчёт",
+        "hero-badge": "Официальное партнёрство • С 2026 года",
+        "hero-btn1": "Смотреть модели", "hero-btn2": "Подобрать под дверь"
+      },
+      en: {
+        "nav-home": "Home", "nav-cctv": "CCTV", "nav-locks": "Smart Locks",
+        "nav-catalog": "Models", "nav-specs": "Specs", "nav-contacts": "Contacts", "cta-btn": "Request Quote",
+        "hero-badge": "Official Partnership • Since 2026",
+        "hero-btn1": "View Models", "hero-btn2": "Match to Your Door"
+      },
+      uz: {
+        "nav-home": "Bosh sahifa", "nav-cctv": "Videokuzatuv", "nav-locks": "Smart qulflar",
+        "nav-catalog": "Modellar", "nav-specs": "Xususiyatlar", "nav-contacts": "Aloqa", "cta-btn": "Hisob so'rash",
+        "hero-badge": "Rasmiy hamkorlik • 2026 yildan",
+        "hero-btn1": "Modellarni ko'rish", "hero-btn2": "Eshikka mosini tanlash"
+      }
+    };
+
+    function setLang(lang, btn) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) el.innerHTML = translations[lang][key];
+      });
+    }
+
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    menuToggle.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+    mobileDrawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileDrawer.classList.remove('open')));
+  </script>
+  <script src="//code.tidio.co/nn0qvc1m2y5am6srffo8ret8fktlyjhs.js" async></script>
+</body>
+</html>
